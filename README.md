@@ -32,7 +32,6 @@ $ recent-projects
 02  BreizhHardware/cours-ISEN-MD | pushed code to This repo contains all my course at ISEN all created using obisidian
 03  BreizhHardware/justif        | pushed code to Open source, self-hostable expense report management, built for international use (multilingual, multi-currency).
 04  BreizhHardware/portfolio     | pushed code to TypeScript
-05  modelec/pcbs_modelec         | worked on Tous les PCBs de Modelec avec les librairies KiCad des composants en stock au club.
 ```
 <!-- recent-projects:end -->
 
