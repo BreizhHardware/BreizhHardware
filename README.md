@@ -31,7 +31,6 @@ $ recent-projects
 01  appen-isen/studysen          | opened a PR in TypeScript
 02  BreizhHardware/cours-ISEN-MD | pushed code to This repo contains all my course at ISEN all created using obisidian
 03  BreizhHardware/justif        | pushed code to Open source, self-hostable expense report management, built for international use (multilingual, multi-currency).
-04  BreizhHardware/portfolio     | pushed code to TypeScript
 ```
 <!-- recent-projects:end -->
 
