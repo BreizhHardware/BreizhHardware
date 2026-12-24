@@ -28,9 +28,10 @@ I am passionate about IT, I am setting up my own small infrastructure, currently
 <!-- recent-projects:start -->
 ```text
 $ recent-projects
-01  BreizhHardware/cours-ISEN-MD | pushed code to This repo contains all my course at ISEN all created using obisidian
-02  appen-isen/studysen          | created TypeScript
-03  BreizhHardware/justif        | pushed code to Open source, self-hostable expense report management, built for international use (multilingual, multi-currency).
+01  BreizhHardware/Unifiarr      | opened a PR in Public repository
+02  BreizhHardware/cours-ISEN-MD | pushed code to This repo contains all my course at ISEN all created using obisidian
+03  appen-isen/studysen          | created TypeScript
+04  BreizhHardware/justif        | pushed code to Open source, self-hostable expense report management, built for international use (multilingual, multi-currency).
 ```
 <!-- recent-projects:end -->
 
