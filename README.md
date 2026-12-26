@@ -28,8 +28,8 @@ I am passionate about IT, I am setting up my own small infrastructure, currently
 <!-- recent-projects:start -->
 ```text
 $ recent-projects
-01  BreizhHardware/Unifiarr      | pushed code to One web interface for Sonarr, Radarr and Prowlarr
-02  BreizhHardware/Unifiarr-sha2 | created Shell
+01  BreizhHardware/Unifiarr      | worked on One web interface for Sonarr, Radarr and Prowlarr
+02  BreizhHardware/Unifiarr-sha2 | worked on Shell
 03  BreizhHardware/cours-ISEN-MD | pushed code to This repo contains all my course at ISEN all created using obisidian
 04  appen-isen/studysen          | created TypeScript
 05  BreizhHardware/justif        | pushed code to Open source, self-hostable expense report management, built for international use (multilingual, multi-currency).
