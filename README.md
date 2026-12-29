@@ -28,10 +28,9 @@ I am passionate about IT, I am setting up my own small infrastructure, currently
 <!-- recent-projects:start -->
 ```text
 $ recent-projects
-01  BreizhHardware/Unifiarr      | pushed code to One web interface for Sonarr, Radarr and Prowlarr
-02  BreizhHardware/Unifiarr-sha2 | reviewed work in Public repository
-03  BreizhHardware/cours-ISEN-MD | pushed code to This repo contains all my course at ISEN all created using obisidian
-04  appen-isen/studysen          | created Open-source mobile app connecting ISEN students, campus communities, academic services and student clubs.
+01  BreizhHardware/Unifiarr      | created One web interface for Sonarr, Radarr and Prowlarr
+02  BreizhHardware/cours-ISEN-MD | pushed code to This repo contains all my course at ISEN all created using obisidian
+03  Masutayunikon/FanKarr        | worked on issues in Self-hosted anime Fankai catalogue with qBittorrent integration. Browse and download fansub kai edits directly from your ARR stack. Built with Vue 3 + Vite, dockerized for Runtipi.
 ```
 <!-- recent-projects:end -->
 
